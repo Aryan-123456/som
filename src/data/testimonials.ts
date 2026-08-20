@@ -1,0 +1,58 @@
+import { Testimonial } from '../types';
+
+export const testimonials: Testimonial[] = [
+  {
+    id: '1',
+    name: 'Alexandra Chen',
+    avatar: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&q=80',
+    rating: 5,
+    text: 'The Celestial Diamond Ring exceeded every expectation. The craftsmanship is impeccable and the diamond catches light beautifully. My fiancé was speechless!',
+    product: 'Celestial Diamond Solitaire Ring',
+    location: 'New York, USA',
+  },
+  {
+    id: '2',
+    name: 'Priya Sharma',
+    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80',
+    rating: 5,
+    text: 'I ordered the Midnight Sapphire Pendant for my anniversary. The packaging was exquisite and the piece itself is even more stunning in person. Truly fine jewellery.',
+    product: 'Midnight Sapphire Pendant Necklace',
+    location: 'Mumbai, India',
+  },
+  {
+    id: '3',
+    name: 'James Richardson',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80',
+    rating: 5,
+    text: 'Bought the Luxury Chronograph Watch as a gift to myself. The attention to detail is extraordinary — from the skeleton movement to the sapphire crystal. Worth every penny.',
+    product: 'Luxury Chronograph Watch',
+    location: 'London, UK',
+  },
+  {
+    id: '4',
+    name: 'Sofia Martinez',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&q=80',
+    rating: 5,
+    text: 'The Rose Gold Eternity Band is absolutely gorgeous. It sits perfectly alongside my engagement ring. The rose gold has a beautiful warm tone that photographs beautifully.',
+    product: 'Rose Gold Eternity Band',
+    location: 'Barcelona, Spain',
+  },
+  {
+    id: '5',
+    name: 'Emma Thompson',
+    avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&q=80',
+    rating: 5,
+    text: 'I\'ve purchased several pieces from Style Oriented Material and each one has been exceptional. The Diamond Stud Earrings are my everyday go-to. Elegant and timeless.',
+    product: 'Diamond Stud Earrings',
+    location: 'Sydney, Australia',
+  },
+  {
+    id: '6',
+    name: 'David Park',
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&q=80',
+    rating: 5,
+    text: 'Outstanding quality and customer service. The Pearl & Diamond Tennis Bracelet I purchased for my wife was beautifully packaged and arrived with all certificates.',
+    product: 'Pearl & Diamond Tennis Bracelet',
+    location: 'Seoul, South Korea',
+  },
+];

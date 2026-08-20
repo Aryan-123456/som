@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-body text-rich-black bg-ivory text-base leading-relaxed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold;
+  }
+
+  img {
+    @apply max-w-full h-auto;
+  }
+
+  a {
+    @apply transition-colors duration-300;
+  }
+
+  ::selection {
+    @apply bg-gold/20 text-rich-black;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2
+           bg-gold text-white font-body font-semibold
+           px-8 py-3.5 rounded-full text-sm tracking-wide uppercase
+           transition-all duration-300
+           hover:bg-gold-dark hover:shadow-gold
+           active:scale-[0.98]
+           focus:outline-none focus:ring-2 focus:ring-gold/50 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2
+           bg-transparent text-rich-black font-body font-semibold
+           px-8 py-3.5 rounded-full text-sm tracking-wide uppercase
+           border border-rich-black/20
+           transition-all duration-300
+           hover:bg-rich-black hover:text-white
+           active:scale-[0.98]
+           focus:outline-none focus:ring-2 focus:ring-rich-black/20 focus:ring-offset-2;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2
+           bg-transparent text-gold font-body font-medium
+           px-6 py-3 text-sm tracking-wide
+           transition-all duration-300
+           hover:text-gold-dark
+           focus:outline-none;
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 xl:px-16;
+  }
+
+  .container-main {
+    @apply max-w-7xl mx-auto section-padding;
+  }
+
+  .card-premium {
+    @apply bg-white rounded-2xl border border-warm-border/50 shadow-soft
+           transition-all duration-300
+           hover:shadow-card hover:-translate-y-1;
+  }
+
+  .input-field {
+    @apply w-full px-5 py-3.5 rounded-xl
+           bg-white border border-warm-border
+           font-body text-rich-black placeholder:text-rich-black/40
+           transition-all duration-300
+           focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/10;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-gold to-gold-dark bg-clip-text text-transparent;
+  }
+
+  .divider-gold {
+    @apply w-16 h-0.5 bg-gradient-to-r from-gold to-gold-dark;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-in {
+    animation: fadeSlideUp 0.6s ease-out forwards;
+  }
+
+  @keyframes fadeSlideUp {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
